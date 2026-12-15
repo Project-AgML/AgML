@@ -21,3 +21,5 @@ from .tools import coco_to_bboxes, convert_bbox_format
 from .hf_loader import HuggingFaceDataLoader
 from .multispectral_hf_loader import MultispectralDataLoader
 from .image_text_to_text_loader import ImageTextToTextShardStore, loadImageTextToTextDataset
+from .collection import DatasetCollection, load_dataset_collection, query_datasets
+from .external import ExternalDatasetHandle, load_external_dataset, resolve_repository_files
